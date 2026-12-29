@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "status": "error",
+  "error": "ENOENT: no such file or directory, open '/home/runner/work/_temp/memory-results/candidate.json'",
+  "revision": "7ebf5753267e353e22e040b7719b0f96c55a3050",
+  "run": "52475196860",
+  "attempt": "1"
+}
